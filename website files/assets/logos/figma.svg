@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="160" viewBox="0 0 512 160" role="img" aria-label="Figma logo style">
+  <rect width="512" height="160" rx="18" fill="#f8fafc" />
+  <g transform="translate(62,35)">
+    <rect x="0" y="0" width="34" height="34" rx="17" fill="#F24E1E" />
+    <rect x="0" y="34" width="34" height="34" rx="17" fill="#A259FF" />
+    <rect x="0" y="68" width="34" height="34" rx="17" fill="#1ABCFE" />
+    <rect x="34" y="0" width="34" height="34" rx="17" fill="#FF7262" />
+    <rect x="34" y="34" width="34" height="34" rx="17" fill="#0ACF83" />
+  </g>
+  <text x="170" y="95" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="700" fill="#111827">Figma</text>
+</svg>

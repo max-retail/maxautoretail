@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="160" viewBox="0 0 512 160" role="img" aria-label="Airwallex logo style">
+  <rect width="512" height="160" rx="18" fill="#eef2ff" />
+  <circle cx="78" cy="80" r="24" fill="#2563eb" />
+  <text x="120" y="92" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700" fill="#0f172a">Airwallex</text>
+</svg>

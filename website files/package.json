@@ -1,0 +1,14 @@
+{
+  "name": "max-auto-retail-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Max Auto Retail website with catalog and quote APIs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

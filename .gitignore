@@ -1,0 +1,23 @@
+# Dependencies
+website files/node_modules/
+
+# Runtime data
+website files/data/quotes.db
+data/quotes.db
+website files/data/quotes.json
+data/quotes.json
+
+# Logs
+website files/*.log
+npm-debug.log*
+
+# Environment files
+website files/.env
+website files/.env.*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.vercel
+.env*.local

@@ -1,0 +1,13 @@
+{
+  "name": "wgaragemerchandise-vercel-runtime",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Root runtime dependencies for Vercel deployment",
+  "scripts": {
+    "start": "node \"website files/server.js\"",
+    "dev": "node \"website files/server.js\""
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
