@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="160" viewBox="0 0 512 160" role="img" aria-label="Envato logo style">
+  <rect width="512" height="160" rx="18" fill="#f0fdf4" />
+  <path d="M74 49c20 0 36 14 36 31s-16 31-36 31c-7 0-14-2-19-5 11-8 18-17 18-26s-7-18-18-26c5-3 12-5 19-5z" fill="#22c55e"/>
+  <text x="130" y="92" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="700" fill="#14532d">envato</text>
+</svg>

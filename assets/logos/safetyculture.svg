@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="160" viewBox="0 0 512 160" role="img" aria-label="SafetyCulture logo style">
+  <rect width="512" height="160" rx="18" fill="#ecfeff" />
+  <path d="M70 56h18l14 24-14 24H70L56 80z" fill="#0891b2"/>
+  <text x="130" y="92" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="700" fill="#0f172a">SafetyCulture</text>
+</svg>

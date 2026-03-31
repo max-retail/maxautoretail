@@ -1,13 +1,14 @@
 {
-  "name": "wgaragemerchandise-vercel-runtime",
-  "private": true,
+  "name": "max-auto-retail-site",
   "version": "1.0.0",
-  "description": "Root runtime dependencies for Vercel deployment",
+  "private": true,
+  "description": "Max Auto Retail website with catalog and quote APIs",
+  "main": "server.js",
   "scripts": {
-    "start": "node \"website files/server.js\"",
-    "dev": "node \"website files/server.js\""
+    "start": "node server.js",
+    "dev": "node server.js"
   },
   "dependencies": {
-    "express": "^4.22.1"
+    "express": "^4.21.2"
   }
 }

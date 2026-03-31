@@ -1,14 +1,20 @@
 {
   "version": 2,
   "functions": {
-    "api/index.js": {
-      "includeFiles": "website files/product-data.js|website files/data/orders.json|website files/data/quotes.json"
+    "server.js": {
+      "includeFiles": "**/*"
     }
   },
-  "rewrites": [
+  "builds": [
     {
-      "source": "/(.*)",
-      "destination": "/api/index.js"
+      "src": "server.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "server.js"
     }
   ]
 }
