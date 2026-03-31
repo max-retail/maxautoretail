@@ -1,3 +1,19 @@
+// Luhn's Algorithm for credit card validation
+function isValidCardNumber(cardNumber) {
+  const sanitized = String(cardNumber).replace(/\D/g, '');
+  let sum = 0;
+  let shouldDouble = false;
+  for (let i = sanitized.length - 1; i >= 0; i--) {
+    let digit = parseInt(sanitized.charAt(i), 10);
+    if (shouldDouble) {
+      digit *= 2;
+      if (digit > 9) digit -= 9;
+    }
+    sum += digit;
+    shouldDouble = !shouldDouble;
+  }
+  return sanitized.length >= 12 && sum % 10 === 0;
+}
 // Payment method UI logic
 document.addEventListener('DOMContentLoaded', function() {
   const paymentMethodSelect = document.getElementById('paymentMethod');
@@ -530,6 +546,17 @@ checkoutForm?.addEventListener('submit', async (event) => {
   const postcode = String(formData.get('postcode') || '').trim();
   const country = String(formData.get('country') || '').trim();
   const notes = String(formData.get('notes') || '').trim();
+
+  // Card validation if card payment selected
+  const paymentMethod = formData.get('paymentMethod');
+  if (paymentMethod === 'card') {
+    const cardNumber = String(formData.get('cardNumber') || '').replace(/\s+/g, '');
+    if (!isValidCardNumber(cardNumber)) {
+      checkoutMessage.textContent = 'Please enter a valid credit/debit card number.';
+      checkoutMessage.style.color = '#b91c1c';
+      return;
+    }
+  }
 
   if (!fullName || !email.includes('@') || !address || !city || !postcode) {
     checkoutMessage.textContent = 'Please complete name, email, and delivery address fields.';

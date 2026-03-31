@@ -251,6 +251,13 @@ app.get('/api/orders', (_req, res) => {
 
 app.use(express.static(__dirname));
 
+
+// Global error handler to always return JSON
+app.use((err, req, res, next) => {
+  console.error('Express error:', err);
+  res.status(500).json({ error: 'Internal server error', details: err.message });
+});
+
 app.get('*', (_req, res) => {
   res.sendFile(path.join(__dirname, 'index.html'));
 });
