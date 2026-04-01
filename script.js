@@ -87,7 +87,28 @@ function readCart() {
 }
 
 function writeCart(cart) {
+// --- Cart inactivity timeout logic ---
+const CART_ACTIVITY_KEY = 'max-auto-retail-cart-activity';
+const CART_TIMEOUT_MINUTES = 30;
+
+function clearCartIfInactive() {
+  const lastActivity = Number(localStorage.getItem(CART_ACTIVITY_KEY) || '0');
+  if (lastActivity) {
+    const now = Date.now();
+    const diffMinutes = (now - lastActivity) / 60000;
+    if (diffMinutes > CART_TIMEOUT_MINUTES) {
+      writeCart([]);
+      localStorage.removeItem(CART_ACTIVITY_KEY);
+    }
+  }
+}
+
+function updateCartActivity() {
+  localStorage.setItem(CART_ACTIVITY_KEY, String(Date.now()));
+}
+  
   localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
+  updateCartActivity();
 }
 
 function getCartTotals(cart) {
@@ -580,6 +601,7 @@ checkoutForm?.addEventListener('submit', async (event) => {
     items: cart,
     totals,
   };
+      clearCartIfInactive();
 
   if (vehicleModalMessage) {
     vehicleModalMessage.textContent = '';
