@@ -46,7 +46,7 @@
           <div>
             <h3>Max Auto Retail (Max Hickey)</h3>
             <p>Vehicle spares-focused supply partner with grouped apparel and footwear support.</p>
-            <p>Trading since August 2025, registered in January 2026. Based in Victoria, Australia.</p>
+            <p>Trading since August 2020, registered in January 2026. Based in Victoria, Australia.</p>
             <p>Service number: <a href="tel:0435681566">0435681566</a></p>
           </div>
           <div>
@@ -70,7 +70,7 @@
             <h4>Contact Us</h4>
             <p>Max Auto Retail (Max Hickey)</p>
             <p>17 Philip Street, Melton South, VIC 3338, Australia</p>
-            <p>Email: <a href="mailto:sales@retailcopty.shop">sales@retailcopty.shop</a></p>
+            <p>Email: <a href="mailto:max.hickey@maxautoretail.com">max.hickey@maxautoretail.com</a></p>
             <a href="tel:0435681566">0435681566</a>
           </div>
         </div>
