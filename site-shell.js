@@ -25,7 +25,7 @@
               </a>
               <span class="phone-info" style="display: flex; align-items: center; gap: .2rem; font-size: .98rem; color: var(--primary-2); font-weight: 500;">
                 <i class="fa-solid fa-phone fa-xs" style="margin-right: .1rem;"></i>
-                <a href="tel:+61435681566" style="color: var(--primary-2); font-weight: 700; text-decoration: underline;">+61 435 681 566</a>
+                <a href="tel:+61413689518" style="color: var(--primary-2); font-weight: 700; text-decoration: underline;">0413 689 518</a>
               </span>
               <button class="cart-btn" id="cartBtn" aria-label="Open cart" style="padding: .35rem .7rem; font-size: .98rem; gap: .3rem;">
                 <i class="fa-solid fa-cart-shopping fa-sm" style="margin-right: .3rem;"></i>Cart
@@ -47,7 +47,7 @@
             <h3>Max Auto Retail (Max Hickey)</h3>
             <p>Vehicle spares-focused supply partner with grouped apparel and footwear support.</p>
             <p>Trading since August 2020, registered in January 2026. Based in Victoria, Australia.</p>
-            <p>Service number: <a href="tel:0435681566">0435681566</a></p>
+            <p>Service number: <a href="tel:+61413689518">0413 689 518</a></p>
           </div>
           <div>
             <h4>Categories</h4>
@@ -71,7 +71,7 @@
             <p>Max Auto Retail (Max Hickey)</p>
             <p>17 Philip Street, Melton South, VIC 3338, Australia</p>
             <p>Email: <a href="mailto:max.hickey@maxautoretail.com">max.hickey@maxautoretail.com</a></p>
-            <a href="tel:0435681566">0435681566</a>
+            <a href="tel:+61413689518">0413 689 518</a>
           </div>
         </div>
         <div class="copyright">
